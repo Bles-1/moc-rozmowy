@@ -260,9 +260,18 @@ body {
     text-align: center;
 }
 
+.kdr {
+    padding: 1rem;
+    text-align: center;
+}
+
+.kdr img {
+    max-width: 100%;
+}
+
 .contact-image {
-     height: 1rem;
-     width: 1rem;
+    height: 1rem;
+    width: 1rem;
 }
 
 .footer {
