@@ -75,7 +75,7 @@ a {
     font-weight: bold;
 }
 
-.about, .contact, .main-image {
+.about, .section-box, .main-image {
     background-color: var(--surface-color);
     border: var(--borders-size) solid var(--border-color);
     border-radius: var(--corners-radius);
@@ -96,11 +96,16 @@ a {
     color: var(--accent-lighter-color);
 }
 
+.accordion-content a {
+    text-decoration: underline;
+    color: var(--text-dark);
+}
+
 .desktop-only {
     display: none;
 }
 
-.contact h4 {
+.section-box h4 {
     color: var(--accent-color);
 }
 
@@ -225,6 +230,15 @@ body {
     max-width: 160px;
 }
 
+.wide .accordion-header {
+    height: 4rem;
+    text-align: center;
+}
+
+.wide {
+    max-width: 400px;
+}
+
 .main-image-container {
     display: flex;
     justify-content: center;
@@ -249,13 +263,13 @@ body {
     text-align: left;
 }
 
-.contacts-container {
+.section-container {
     padding: 5rem;
     padding-top: 0rem;
     padding-bottom: 2rem;
 }
 
-.contact {
+.section-box {
     padding: 1rem 1rem 0 1rem;
     text-align: center;
 }
@@ -269,7 +283,14 @@ body {
     max-width: 100%;
 }
 
-.contact-image {
+.prices-container li {
+    margin-bottom: 3px;
+    margin-left: 1rem;
+    text-align: left;
+    list-style: circle;
+}
+
+.section-box-image {
     height: 1rem;
     width: 1rem;
 }
@@ -321,7 +342,11 @@ body {
             padding: 0;
     }
 
-    .contacts-container {
+    .wide {
+        max-width: 400px;
+    }
+
+    .section-container {
         justify-content: center;
         padding-top: 0rem;
         padding-bottom: 2rem;
@@ -329,7 +354,7 @@ body {
 }
 
 @media (max-witdh: 375px) {
-    .contacts-container {
+    .section-container {
         padding: 0 1rem 2rem 1rem;
     }
 }
@@ -340,7 +365,7 @@ body {
     }
 
     .professions-container, 
-    .contacts-container, 
+    .section-container, 
     .about, 
     .image-logo {
         margin-left: 1rem;
@@ -404,6 +429,10 @@ body {
         width: 50%;
     }
 
+    .wide {
+        max-width: 800px;
+    }
+
     .image-logo {
         grid-column: 1;
         grid-row: 1;
@@ -443,13 +472,17 @@ body {
         padding: 2rem;
     }
 
-    .contacts-container {
+    .section-container {
         justify-content: center;
         gap: 5rem;
     }
 
-    .contact {
+    .section-box {
         max-width: 350px;
+    }
+
+    .prices-container li {
+        margin-left: 3rem;
     }
 
     .desktop-only {
