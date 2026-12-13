@@ -106,6 +106,29 @@
             </div>
         </section>
 
+        <section class="section-container prices-container two-columns-stretch">
+            <div class="accordion wide">
+                <button class="accordion-header">Cennik&nbsp▿</button>
+                <div class="accordion-content">
+                <ul>
+                <li><b>Psychoterapia indywidualna:</b> 60 min 180 zł</li>
+                <li><b>Psychoterapia par:</b> 80 min 250 zł</li>
+                <li><b>Konsultacja seksuologiczna:</b> 60 min 200 zł</li>
+                <li><b>Coaching:</b> 60 min 200 zł</li>
+                <li><h4>Terapia niskopłatna:</h4>
+                Dla osób w trudnej sytuacji finansowej koszt sesji wynosi 100 zł. (Czas trwania bez zmian.)<br/>
+                Liczba miejsc ograniczona.</li>
+                </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-container two-columns-stretch">
+            <div class="accordion wide">
+                <button class="accordion-header" data-cal-link="mocrozmowy" data-cal-namespace="terapia" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>UMÓW SIĘ</button>
+            </div>
+        </section>
+
         <section class="section-container two-columns-stretch">
             <div class="section-box soft-shadow">
                 <h3>Kontakt:</h3>
@@ -126,23 +149,6 @@
                 <h4>Współpracuję z</h4>
                 <p><a href="https://www.il-senso.pl/nasz-zespol/magdalena-radczyc/">Centrum Terapii Ill Senso</a></p>
                 <hr/>
-            </div>
-        </section>
-
-        <section class="section-container prices-container two-columns-stretch">
-            <div class="accordion wide">
-                <button class="accordion-header">Cennik&nbsp▿</button>
-                <div class="accordion-content">
-                <ul>
-                <li><b>Psychoterapia indywidualna:</b> 60 min 180 zł</li>
-                <li><b>Psychoterapia par:</b> 80 min 250 zł</li>
-                <li><b>Konsultacja seksuologiczna:</b> 60 min 200 zł</li>
-                <li><b>Coaching:</b> 60 min 200 zł</li>
-                <li><h4>Terapia niskopłatna:</h4>
-                Dla osób w trudnej sytuacji finansowej koszt sesji wynosi 100 zł. (Czas trwania bez zmian.)<br/>
-                Liczba miejsc ograniczona.</li>
-                </ul>
-                </div>
             </div>
         </section>
         
@@ -189,6 +195,23 @@
             lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
         });
     </script>
+
+    <!-- Cal element-click embed code begins -->
+    <script type="text/javascript">
+    (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+    Cal("init", "terapia", {origin:"https://app.cal.com"});
+    Cal.config = Cal.config || {};
+    Cal.config.forwardQueryParams = true;
+
+    
+    // Important: Please add the following attributes to the element that should trigger the calendar to open upon clicking.
+    // `data-cal-link="mocrozmowy/terapia"`
+    // data-cal-namespace="terapia"
+    // `data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'`
+
+    Cal.ns.terapia("ui", {"cssVarsPerTheme":{"light":{"cal-brand":"#16324F"},"dark":{"cal-brand":"#6fa1c5"}},"hideEventTypeDetails":false,"layout":"month_view"});
+    </script>
+    <!-- Cal element-click embed code ends -->
 </body>
 
 </html>
